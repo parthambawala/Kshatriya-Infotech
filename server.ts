@@ -4,7 +4,7 @@ const path = require('node:path');
 const { URL } = require('node:url');
 
 const PORT = Number(process.env.PORT || 4173);
-const ROOT = __dirname;
+const ROOT = process.cwd();
 const PUBLIC_DIR = path.join(ROOT, 'public');
 const DATA_DIR = path.join(ROOT, 'data');
 const MAX_BODY_BYTES = 200_000;
